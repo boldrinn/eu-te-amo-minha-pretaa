@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Um presente pra você</title>
+<meta name="claude:search" content="Um presente de Natal romântico em forma de site. A pessoa toca no presente até abrir um textinho e depois acende uma árvore de Natal para ver um eu te amo gigante. Fundo vermelho escuro.">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:linear-gradient(#14233f,#3b5378) fixed;min-height:100vh;color:#fff8ee;font-family:Nunito,system-ui,sans-serif;text-align:center}
+#fundo{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{max-width:28rem;margin:auto;padding:2rem 1.25rem}
+h1{font-family:Lobster,cursive;font-weight:400;font-size:2.4rem;margin:0}
+button{background:none;border:0;cursor:pointer;font:inherit;color:inherit;padding:0}
+button:focus-visible{outline:3px solid #ffd36e;outline-offset:6px;border-radius:1rem}
+#presente{display:block;margin:1.5rem auto;transition:scale .2s}
+#dica{font-size:1.1rem}
+#texto{background:#fff8ee;color:#4a0d18;border-radius:1rem;padding:1.25rem;margin:1.5rem 0;font-size:1.2rem;line-height:1.5}
+.tampa{transition:translate .4s}
+.tampa{transform-box:fill-box;transform-origin:left bottom;transition:translate .7s cubic-bezier(.3,1.8,.5,1),rotate .7s}
+.aberto .tampa{translate:-14px -34px;rotate:-18deg}
+#presente svg,#arvore svg{overflow:visible}
+.floco,.coracao{position:fixed;pointer-events:none}
+.floco{top:-10px;border-radius:50%;background:#fff;z-index:-1;animation:cai linear infinite}
+@keyframes cai{to{transform:translate(30px,105vh)}}
+.luz{animation:pisca 1.6s ease-in-out infinite alternate}
+@keyframes pisca{to{opacity:.2}}
+
+
+#amor:not([hidden]){animation:surge .6s}
+@keyframes surge{from{opacity:0;scale:1.15}}
+@media(prefers-reduced-motion:reduce){.floco{display:none}.luz,.acesa{animation:none}}
+#amor{position:fixed;inset:0;background:radial-gradient(circle at 50% 40%,#8c3140,#4a1626 70%,#2b0f1f);text-shadow:0 4px 18px #0007;display:grid;place-content:center;gap:1rem;font-family:Lobster,cursive;font-size:clamp(4rem,24vw,10rem);line-height:1.1}
+[hidden]{display:none!important}
+.nivel,.estrela{opacity:.18;transition:opacity .5s}
+.acesa{opacity:1;filter:drop-shadow(0 0 6px #ffd98a)}
+.pulsa{display:block;font-size:.8em;animation:bate 1.1s ease-in-out infinite}
+@keyframes bate{15%,45%{scale:1.2}30%{scale:1}}
+#amor small{font:500 1.2rem Nunito,sans-serif;padding:0 1rem}
+.sobe{position:fixed;bottom:-2rem;color:#f6a5ad;pointer-events:none;z-index:2;animation:sobe 5s linear forwards}
+@keyframes sobe{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.pulsa{animation:none}.sobe{display:none}}
+main{min-height:100vh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#presente{margin:3rem auto}
+#texto{text-align:left}
+</style>
+</head>
+<body>
+<svg id="fundo" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="325" cy="80" r="28" fill="#f7e9c4"/><circle cx="0" cy="0" r="1.0" fill="#fff" opacity=".6"/><circle cx="97" cy="173" r="1.7" fill="#fff" opacity=".6"/><circle cx="194" cy="346" r="2.4" fill="#fff" opacity=".6"/><circle cx="291" cy="519" r="1.0" fill="#fff" opacity=".6"/><circle cx="388" cy="72" r="1.7" fill="#fff" opacity=".6"/><circle cx="85" cy="245" r="2.4" fill="#fff" opacity=".6"/><circle cx="182" cy="418" r="1.0" fill="#fff" opacity=".6"/><circle cx="279" cy="591" r="1.7" fill="#fff" opacity=".6"/><circle cx="376" cy="144" r="2.4" fill="#fff" opacity=".6"/><circle cx="73" cy="317" r="1.0" fill="#fff" opacity=".6"/><circle cx="170" cy="490" r="1.7" fill="#fff" opacity=".6"/><circle cx="267" cy="43" r="2.4" fill="#fff" opacity=".6"/><circle cx="364" cy="216" r="1.0" fill="#fff" opacity=".6"/><circle cx="61" cy="389" r="1.7" fill="#fff" opacity=".6"/><circle cx="158" cy="562" r="2.4" fill="#fff" opacity=".6"/><circle cx="255" cy="115" r="1.0" fill="#fff" opacity=".6"/><circle cx="352" cy="288" r="1.7" fill="#fff" opacity=".6"/><circle cx="49" cy="461" r="2.4" fill="#fff" opacity=".6"/><circle cx="146" cy="14" r="1.0" fill="#fff" opacity=".6"/><circle cx="243" cy="187" r="1.7" fill="#fff" opacity=".6"/><circle cx="340" cy="360" r="2.4" fill="#fff" opacity=".6"/><circle cx="37" cy="533" r="1.0" fill="#fff" opacity=".6"/><circle cx="134" cy="86" r="1.7" fill="#fff" opacity=".6"/><circle cx="231" cy="259" r="2.4" fill="#fff" opacity=".6"/><circle cx="328" cy="432" r="1.0" fill="#fff" opacity=".6"/><circle cx="25" cy="605" r="1.7" fill="#fff" opacity=".6"/><circle cx="122" cy="158" r="2.4" fill="#fff" opacity=".6"/><circle cx="219" cy="331" r="1.0" fill="#fff" opacity=".6"/><circle cx="316" cy="504" r="1.7" fill="#fff" opacity=".6"/><circle cx="13" cy="57" r="2.4" fill="#fff" opacity=".6"/><circle cx="110" cy="230" r="1.0" fill="#fff" opacity=".6"/><circle cx="207" cy="403" r="1.7" fill="#fff" opacity=".6"/><circle cx="304" cy="576" r="2.4" fill="#fff" opacity=".6"/><circle cx="1" cy="129" r="1.0" fill="#fff" opacity=".6"/><circle cx="98" cy="302" r="1.7" fill="#fff" opacity=".6"/><circle cx="195" cy="475" r="2.4" fill="#fff" opacity=".6"/><circle cx="292" cy="28" r="1.0" fill="#fff" opacity=".6"/><circle cx="389" cy="201" r="1.7" fill="#fff" opacity=".6"/><circle cx="86" cy="374" r="2.4" fill="#fff" opacity=".6"/><circle cx="183" cy="547" r="1.0" fill="#fff" opacity=".6"/><circle cx="280" cy="100" r="1.7" fill="#fff" opacity=".6"/><circle cx="377" cy="273" r="2.4" fill="#fff" opacity=".6"/><circle cx="74" cy="446" r="1.0" fill="#fff" opacity=".6"/><circle cx="171" cy="619" r="1.7" fill="#fff" opacity=".6"/><circle cx="268" cy="172" r="2.4" fill="#fff" opacity=".6"/><circle cx="365" cy="345" r="1.0" fill="#fff" opacity=".6"/><circle cx="62" cy="518" r="1.7" fill="#fff" opacity=".6"/><circle cx="159" cy="71" r="2.4" fill="#fff" opacity=".6"/><circle cx="256" cy="244" r="1.0" fill="#fff" opacity=".6"/><circle cx="353" cy="417" r="1.7" fill="#fff" opacity=".6"/><circle cx="50" cy="590" r="2.4" fill="#fff" opacity=".6"/><circle cx="147" cy="143" r="1.0" fill="#fff" opacity=".6"/><circle cx="244" cy="316" r="1.7" fill="#fff" opacity=".6"/><circle cx="341" cy="489" r="2.4" fill="#fff" opacity=".6"/><circle cx="38" cy="42" r="1.0" fill="#fff" opacity=".6"/><circle cx="135" cy="215" r="1.7" fill="#fff" opacity=".6"/><circle cx="232" cy="388" r="2.4" fill="#fff" opacity=".6"/><circle cx="329" cy="561" r="1.0" fill="#fff" opacity=".6"/><circle cx="26" cy="114" r="1.7" fill="#fff" opacity=".6"/><circle cx="123" cy="287" r="2.4" fill="#fff" opacity=".6"/><circle cx="325" cy="80" r="55" fill="#f7e9c4" opacity=".12"/><path d="M0 640L90 520L160 610L260 490L400 630V800H0Z" fill="#2d4670"/><path d="M230 527L260 490L292 524L272 516L260 530L248 515Z" fill="#dfe8f5"/><path transform="translate(0 680) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(26 696) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(52 688) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(78 680) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(104 696) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(130 688) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(156 680) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(182 696) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(208 688) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(234 680) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(260 696) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(286 688) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(312 680) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(338 696) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(364 688) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(390 680) scale(0.76)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><path transform="translate(416 696) scale(0.6)" fill="#26455a" d="M0-60L18-30H10L28 0H-28L-10-30H-18Z"/><g transform="translate(40 690) scale(0.9)" fill="#31574f"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><g transform="translate(120 690) scale(0.6)" fill="#31574f"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><g transform="translate(290 690) scale(0.7)" fill="#31574f"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><g transform="translate(370 690) scale(1)" fill="#31574f"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><path d="M0 700Q110 660 220 705T400 690V800H0Z" fill="#c9d8e8"/><g transform="translate(15 745) scale(1.4)" fill="#1d4438"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><g transform="translate(385 745) scale(1.5)" fill="#1d4438"><path d="M0-120Q14-88 32-72Q20-72 14-74Q28-46 48-32Q32-32 24-36Q40-8 62 6Q0 22-62 6Q-40-8-24-36Q-32-32-48-32Q-28-46-14-74Q-20-72-32-72Q-14-88 0-120Z"/><rect x="-7" y="8" width="14" height="18" fill="#3d2b24"/></g><path d="M0 760Q150 725 400 770V800H0Z" fill="#eef3f8"/><ellipse cx="205" cy="728" rx="70" ry="12" fill="#ffd98a" opacity=".3"/><path fill="#7d4a3c" d="M175 680H235V728H175Z"/><path fill="#eef3f8" d="M165 684L205 648L245 684Z"/><path fill="#ffd36e" d="M183 694H198V709H183ZM213 694H228V709H213Z"/><path fill="#4a2a22" d="M199 708H212V728H199Z"/></svg>
+<main>
+<h1>Minha preta, tem um presente pra você</h1>
+<button id="presente" aria-label="Abrir o presente"><svg viewBox="0 0 200 190" width="180" aria-hidden="true"><ellipse cx="100" cy="180" rx="85" ry="8" opacity=".25"/><rect x="35" y="80" width="130" height="100" rx="6" fill="#a8323e"/><g class="tampa"><rect x="25" y="58" width="150" height="34" rx="6" fill="#c0424c"/><path d="M100 58C70 10 30 30 55 52Q70 62 100 58C130 62 145 62 150 45C160 15 120 15 100 58Z" fill="#e6bd6a"/></g><rect x="88" y="92" width="24" height="88" fill="#e6bd6a"/></svg></button>
+<p id="dica" aria-live="polite">Toque no presente.</p>
+<div id="texto" hidden><p><b>FELIZ NATAL, AMOR DA MINHA VIDA!</b></p>
+<p>Ai, amor, se eu pudesse pedir ao Papai Noel um presente de Natal, eu pediria uma tal de Larissa Vitória, uma mulher linda em todos os aspectos, que até as pequenas partículas e átomos que tem no corpo dela são perfeitos. Uma mulher que tem uma beleza encantadora por dentro e por fora, uma mulher que vence e vence todos os dias: dedicada, vencedora, esforçada, corajosa, inteligente, linda, maravilhosa, gostosa, elegante, impecável e, SEMPRE, ACIMA DE TUDO, PERFEITA EM TODOS OS ASPECTOS.</p>
+<p>Não tem como definir você, amor, com uma palavra, frase ou sinônimo, porque nenhuma palavrinha, sinônimo ou frase vai definir a beleza da mulher que você é, meu amor. E ainda bem que não só o Papai Noel me deu você como presente, mas sim Jesus Cristo me deu essa oportunidade de conhecer essa mulher incrível que eu posso chamar de amor da minha vida. Eu te amo muito, minha preta.</p>
+<p>E pensar que a gente se conheceu do nada, meu amor, num momento aleatório de um dia qualquer, e esse dia se tornou especial para mim. Realmente, quando pedi a Deus uma mulher perfeita, não pensei que seria TÃO PERFEITA ASSIM. Conhecer você foi a melhor coisa desse ano, amor. Você sempre foi meu ponto de paz, meu porto seguro, e sempre será, meu amor.</p>
+<p>Cada conversa que eu tive com você até hoje, eu guardo com muito carinho e amor na minha alma, porque o coração um dia para, mas a alma nunca. E quero sempre lembrar de todos os momentos com você até hoje, de todos os presentes que você já me deu: seus textos, seus bons-dias, suas boas-noites, nossas fofocas, nossos momentos de jogar, os filmes e séries que a gente assistiu, tudo, tudo, tudo. Você foi o presente que sempre pedi a Deus.</p>
+<p>E quero que saiba sempre, meu amor: quero passar a minha vida inteira ao seu lado. Vou SEMPRE ESCOLHER VOCÊ, AMOR, e sempre estarei ao seu lado, em todos os momentos bons e ruins da nossa vida. Prometo continuar e melhorar ainda mais o homem que vou me tornar. Quero ser o melhor homem da sua vida, amor, aquele homem honesto, trabalhador, cuidadoso, respeitoso e, acima de tudo, amoroso com a minha rainha. Eu te admiro e amo tanto você, meu amor.</p>
+<p>Pode ter certeza também, amor, que mesmo que a gente esteja passando este Natal longe um do outro, por conta dessa maldita distância, futuramente estaremos passando Natal, Ano-Novo, Carnaval, Páscoa e todos os outros momentos juntos, lado a lado. Este será o primeiro de muitos Natais que a gente vai passar juntos, mas será o último Natal à distância, porque futuramente nossos Natais serão juntos, meu amor. Essa é a minha promessa a você, minha rainha. Eu te amo muito, minha preta.</p>
+<p><b>FELIZ NATAL, LARISSA VITÓRIA!<br>EU TE AMO MUITO, AMOR!</b></p></div>
+<div id="parte" hidden>
+<button id="arvore" aria-label="Acender a árvore"><svg viewBox="0 0 200 215" width="200" aria-hidden="true"><rect x="88" y="180" width="24" height="28" fill="#6b4a36"/><path d="M100 30L140 90H122L162 140H138L180 188H20L62 140H38L78 90H60Z" fill="#2c6a52" stroke="#2c6a52" stroke-width="8" stroke-linejoin="round"/><g class="nivel"><circle cx="55" cy="165" r="7" fill="#ffd98a"/><circle cx="100" cy="172" r="7" fill="#f08a92"/><circle cx="145" cy="165" r="7" fill="#a9d4e8"/></g><g class="nivel"><circle cx="72" cy="135" r="7" fill="#ffd98a"/><circle cx="128" cy="135" r="7" fill="#f08a92"/></g><g class="nivel"><circle cx="62" cy="108" r="7" fill="#ffd98a"/><circle cx="102" cy="115" r="7" fill="#f08a92"/><circle cx="138" cy="108" r="7" fill="#a9d4e8"/></g><g class="nivel"><circle cx="82" cy="82" r="7" fill="#ffd98a"/><circle cx="118" cy="82" r="7" fill="#f08a92"/></g><g class="nivel"><circle cx="92" cy="55" r="7" fill="#ffd98a"/><circle cx="110" cy="58" r="7" fill="#f08a92"/></g><path class="estrela" d="M100 2L107 20L126 21L111 33L116 52L100 41L84 52L89 33L74 21L93 20Z" fill="#ffd36e"/></svg></button>
+<p id="aviso" aria-live="polite" style="background:#14233fcc;border-radius:1rem;padding:.5rem">Toque na árvore para acender as luzes.</p>
+</div>
+</main>
+<button id="amor" hidden aria-label="Fechar"><span class="pulsa">❤️</span><span>Eu te amo</span><small>hoje, amanhã e em todos os Natais</small></button>
+<script>
+const $=id=>document.getElementById(id);
+let n=0;
+$('presente').onclick=()=>{
+if(n>=3)return;
+n++;
+$('presente').style.scale=1+n*.12;
+$('dica').textContent=['Isso, mais uma vez!','Quase abrindo...','Abriu!'][n-1];
+if(n===3){$('presente').classList.add('aberto');$('texto').hidden=$('parte').hidden=false}
+};
+let acesas=0;
+$('arvore').onclick=()=>{
+const niveis=document.querySelectorAll('#arvore .nivel');
+if(acesas<5){niveis[acesas++].classList.add('acesa');$('aviso').textContent=acesas<5?'Continue, faltam '+(5-acesas)+(acesas===4?' toque.':' toques.'):'A árvore acendeu!';
+if(acesas===5){document.querySelector('.estrela').classList.add('acesa');$('aviso').textContent='A árvore acendeu! Toque nela para ver 3 motivos pelos quais eu te amo.'}}
+else{
+const motivos=['A mulher vitoriosa que vence todos os dias.','A mulher mais perfeita desse mundo.','A mulher que é o meu ponto de paz.'];
+if(acesas<8){$('aviso').textContent=(acesas-4)+'. '+motivos[acesas-5];acesas++}
+else $('amor').hidden=false;
+}
+};
+$('amor').onclick=()=>{$('amor').hidden=true};
+</script>
+<script>
+for(let i=0;i<60;i++){const f=document.createElement('div');f.className='floco';const t=3+Math.random()*5;f.style.cssText=`left:${Math.random()*100}vw;width:${t}px;height:${t}px;opacity:${.4+Math.random()*.6};animation-duration:${6+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.appendChild(f)}
+document.querySelectorAll('#fundo g').forEach(g=>[[0,-95],[-14,-55],[16,-42],[-28,-12],[24,-16],[2,-22]].forEach(([x,y],i)=>{const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',3);c.setAttribute('fill',['#ffd98a','#e98a8f','#a9d4e8'][i%3]);c.setAttribute('class','luz');c.style.animationDelay=i*.3+'s';g.appendChild(c)}));
+let estourou=false;
+const caixa=document.getElementById('presente');
+caixa.addEventListener('click',()=>{
+caixa.animate([{rotate:'0deg'},{rotate:'-12deg'},{rotate:'12deg'},{rotate:'-8deg'},{rotate:'8deg'},{rotate:'0deg'}],500);
+if(!caixa.classList.contains('aberto')||estourou)return;estourou=true;
+const r=caixa.getBoundingClientRect();
+for(let i=0;i<28;i++){const h=document.createElement('span');h.className='coracao';h.textContent=['❤','✦','❄'][i%3];h.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/3}px;font-size:${16+Math.random()*18}px;color:${['#f08a92','#ffd98a','#fff'][i%3]}`;document.body.appendChild(h);
+h.animate([{opacity:1},{transform:`translate(${(Math.random()-.5)*320}px,${-60-Math.random()*220}px) rotate(${Math.random()*360}deg)`,opacity:0}],{duration:1400+Math.random()*800,easing:'ease-out',fill:'forwards'}).onfinish=()=>h.remove()}
+});
+</script>
+<script>
+setInterval(()=>{if(document.getElementById('amor').hidden)return;const h=document.createElement('span');h.className='sobe';h.textContent='\u2764';h.style.left=Math.random()*95+'vw';h.style.fontSize=14+Math.random()*26+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),5000)},250);
+</script>
+</body>
+</html>
